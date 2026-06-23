@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<title>GEELY | Kinetic Precision – Indonesia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════
+     MOBILE MENU
+═══════════════════════════════════════════════ -->
+<div class="mobile-menu" id="mobile-menu">
+  <span class="mobile-menu-close material-symbols-outlined" id="mobile-close">close</span>
+  <a href="#models">Models</a>
+  <div class="mobile-submenu">
+    <a href="detail-ex2.html" >GEELY EX2</a>
+    <a href="detail-starray.html" >GEELY STARRAY EM-i</a>
+    <a href="detail-ex5.html" >GEELY EX5</a>
+  </div>
+  <a href="#technology">Technology</a>
+  <a href="#care">Geely Care+</a>
+  <a href="#location">Find Us</a>
+  <!-- //nanti dibuat galeri foto atau tentang kami atau semacamnya -->
+  <!-- <a href="#">About Us</a> -->
+  <a href="https://wa.me/6287833630467" target="_blank" rel="noopener noreferrer" class="btn-primary btn-wide">Test Drive</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════ -->
+<nav id="main-nav">
+  <div class="nav-left">
+    <div class="brand">
+        <img src="images/logo-geely-removebg-preview.png" alt="Geely Logo" class="geely-logo-img">
+        <!-- <span class="care-logo-text">GEELY</span> -->
+    </div>
+    <ul class="nav-links">
+        <li class="nav-item dropdown">
+          <a href="#models" class="active nav-link"><strong>Models</strong></a>
+          <ul class="dropdown-menu">
+            <li><a href="detail-ex2.html" >GEELY EX2</a></li>
+            <li><a href="detail-starray.html" >GEELY STARRAY EM-i</a></li>
+            <li><a href="detail-ex5.html" >GEELY EX5</a></li>
+          </ul>
+        </li>
+      <li><a href="#technology"><strong>Technology</strong></a></li>
+      <li><a href="#care"><strong>Geely Care+</strong></a></li>
+      <li><a href="#location"><strong>Find Us</strong></a></li>
+      <!-- //nanti dibuat galeri foto atau tentang kami atau semacamnya -->
+      <!-- <li><a href="#"><strong>About Us</strong></a></li> -->
+    </ul>
+  </div>
+  <div class="nav-right">
+    <!-- <button class="btn-primary desktop-only">Test Drive</button> -->
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg">
+    <video class="hero-video" autoplay muted loop playsinline poster="https://lh3.googleusercontent.com/aida-public/AB6AXuBzDccQlyrMGMQDxy0RXOLtYtmqzKGjJRdedPpzX-lf3USawGs9Tmrn2UQ7ldjp4bGFBbivZxWz6t1D1vLbYnXJnP5YELUUdqB-4rP2a9-wZQwuJPBzLwRrCLIYrjPeK5UnynqMSSKZZbsYExq7aAPW0EGNpIOdvD9jzZMiqvEhFPleSJ7tEUK5-rXkBee0aDWx1AKG17C5DMVfflM6kP0odjHi3ETrYCyqf0C2mc_Xr8Wm5DnsVBXI74MRsIwVBuG0TR6rBGIR7l-R">
+      <source src="videos/baru3.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-inner">
+      <p class="hero-tag">EXTRA FUN 2 YOU</p>
+
+      <h1 class="hero-title">
+        GEELY JAWA TIMUR
+      </h1>
+
+      <div class="hero-actions">
+        <a class="btn-primary" href="https://wa.me/6287833630467" target="_blank">TEST DRIVE</a>
+        <a class="btn-secondary" href="PRICELIST.pdf" download>BROCHURE</a>
+      </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     MODELS SECTION
+═══════════════════════════════════════════════ -->
+<section class="models-section">
+  <div class="container centered-text">
+    <h2 class="section-title reveal">ALL THE GEELY AUTO INDONESIA MODELS</h2>
+    <div class="models-tabs reveal reveal-delay-1">
+      <button class="tab-btn active" data-tab="ex2">GEELY EX2</button>
+      <button class="tab-btn" data-tab="starray">GEELY STARRAY EM-i</button>
+      <button class="tab-btn" data-tab="ex5">GEELY EX5</button>
+    </div>
+
+    <div class="model-slider reveal reveal-delay-2">
+      <button class="slider-btn prev" id="slider-prev">
+        <span class="material-symbols-outlined">chevron_left</span>
+      </button>
+        <img id="model-img"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAcwPHCIu70rP8F-c4xqRdMMhgFT_jOx90e1OXjga0Hz_xnLB9QWqCaPo31ZdNDjZMMLhdO4gehyeek2o5ARFz47J3w4MNgVrhx4yayKMcJ3XTQ9DjZCpwqxrlrIzxSBpQcLpzk8s-CvoAcThDZ-p3HgshUqG3fiF4Rhh3Y5Hf_OmYUFojHsiTmrbA_UUtukcgtQwZ6EFCLJN7AEFwHDPU7sGKSy4MOZRefVyjtxy7Wzvvi9esOXGR8nEdI4elISs0sUZ8mG-ZUdQB"
+          alt="GEELY EX2"/>
+      <button class="slider-btn next" id="slider-next">
+        <span class="material-symbols-outlined">chevron_right</span>
+      </button>
+    </div>
+
+    <div class="model-specs reveal reveal-delay-2">
+      <div class="spec-item">
+        <div class="spec-value">395 <span class="spec-unit">km</span></div>
+        <div class="spec-label">Driving Range (NEDC Combined)</div>
+      </div>
+      <div class="spec-item">
+        <div class="spec-value">25 <span class="spec-unit">min</span></div>
+        <div class="spec-label">DC Fast Charging Time</div>
+      </div>
+      <div class="spec-item">
+        <div class="spec-value">11.5 <span class="spec-unit">s</span></div>
+        <div class="spec-label">Acceleration 0 to 100km/h</div>
+      </div>
+    </div>
+
+    <div class="models-cta reveal reveal-delay-3">
+      <a class="btn-primary" id="view-more-link" href="detail-ex2.html">Selengkapnya</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     GEELY CARE+
+═══════════════════════════════════════════════ -->
+<section id="care" class="care-section">
+  <div class="container">
+    <div class="care-grid">
+      <!-- Text col -->
+      <div class="care-text-col reveal">
+        <div class="care-logo">
+          <span class="care-logo-text">GEELY</span>
+          <span class="care-logo-plus">care+</span>
+          <span class="material-symbols-outlined icon-fill">add_circle</span>
+        </div>
+        <p class="care-desc">
+          Memberikan layanan profesional dengan standar global, memenuhi janji dengan efisiensi dan keandalan, serta menawarkan perhatian yang ramah dan tulus. Geely Care+ melampaui layanan dan ekspektasi—ini adalah pendamping mobilitas Anda yang dapat diandalkan.
+        </p>
+        <div class="care-features">
+          <div class="care-feature snappy">
+            <div class="care-feature-icon">
+              <span class="material-symbols-outlined">verified</span>
+            </div>
+            <div>
+              <div class="care-feature-title">Professional</div>
+              <div class="care-feature-desc">Perawatan presisi, solusi ahli. Didukung oleh keahlian global dan teknologi canggih.</div>
+            </div>
+          </div>
+          <div class="care-feature snappy">
+            <div class="care-feature-icon">
+              <span class="material-symbols-outlined">bolt</span>
+            </div>
+            <div>
+              <div class="care-feature-title">Efficient</div>
+              <div class="care-feature-desc">Respons cepat, pengiriman mulus. Sistem cerdas mempercepat setiap tindakan.</div>
+            </div>
+          </div>
+          <div class="care-feature snappy">
+            <div class="care-feature-icon">
+              <span class="material-symbols-outlined">volunteer_activism</span>
+            </div>
+            <div>
+              <div class="care-feature-title">Friendly</div>
+              <div class="care-feature-desc">Koneksi hangat, perhatian yang tulus. Dukungan yang menghormati membuat Anda merasa nyaman.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Image col -->
+      <div class="care-img-col reveal reveal-delay-2">
+        <div class="img-wrapper">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM8as2V5NeL7H59xy3TAYaXRLZIyquzc95YS7vO35IcJZUJkKyRDj8bDkYdRrlj_nbprw9DIgI0iaH-mJLDmbZxAGFIre6lumO9zBA2vtmfaScQbUf8pc9L8gziuAD1lmn2S6Dnnb_HnLU8NzxU1kKfpZ-wFJ9_oVvnp8xPbkm9jrDbegd-A6dxBBKTCcsoxwQB2ETOUhn2mJStAAE7PDqKPvuoe0linYV6KVapdjR0grarDl37i9M1HlW9gqEj9c7g5iMj1-nMcd4" alt="Geely Care+ Service"/>
+          <div class="care-img-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     LOCATION
+═══════════════════════════════════════════════ -->
+<section id="location" class="location-section">
+  <div class="location-map">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlsXel02_iLosfDvvagWnzpmAqpSlKtQweSYoAwJuJ84ony0RxGLepOu_G-Di1UkARFTIf8wM9naLJzJqH7tRgxYK3x2bJpEEO0ThnoAQRuDGsM42KGKCeASTXBJ1wXktjoho85cnn5DiyHOHJ1jZpScroa9u2G9lqbVMQ9yaq1pM_neq1jKQtsGAG8ezd5DXHKEuV7HixsfWhNJLaXx2WTycqd52qIq_GNJIZKyUUxcQg_C3YG7SE5BbyKKw7ZJZsPxSvP6s5JQwR" alt="Indonesia Map"/>
+  </div>
+  <div class="location-content reveal">
+    <h2 class="section-title">FIND GEELY IN YOUR LOCATION</h2>
+    <div class="location-cta">
+      <a href="https://maps.app.goo.gl/d6iispXHM5RBGLFb7?g_st=iwb" target="_blank" class="btn-primary btn-large">Selengkapnya</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     TECHNOLOGY
+═══════════════════════════════════════════════ -->
+<section id="technology"  class="tech-section">
+  <div class="container">
+    <h2 class="section-title reveal">CORE TECHNOLOGIES, EVOLVING MOBILITY</h2>
+    <div class="tech-grid">
+      <div class="tech-card reveal">
+        <div class="tech-card-img">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC8PFmpQ5qWaHlxr2ucAFYeBZTCC6Q7_dY6u13AdTCRsZQHRacEEfF6fBJhn9nk5Px-u8NuRb1FPOgXn30-sNghSe1UnhnaV5hs7_XLjxf47TdzJnfpp2vm6_9UnJtopIDlRd-cwDJ4Dbx8bivfmfFqvRcmI8i3bfhFtbfZUZNQmofH6AO3aizANEX5QZ5mU2mFKhixIg6NH50zdA1WXGq4xMZiRh4XqEH08eLsy-45Y2tj4HjeLXTY3G_IVyzvHORUD9o3QD4bcX8" alt="GEA Architecture" />
+        </div>
+        <div class="tech-card-body">
+          <h3 class="tech-card-title">GEA Architecture</h3>
+          <p class="tech-card-desc">Platform kendaraan modular generasi berikutnya yang dirancang untuk memberikan peningkatan keselamatan, dinamika berkendara yang unggul, dan integrasi powertrain yang fleksibel di seluruh lini kendaraan Geely.</p>
+        </div>
+      </div>
+      <div class="tech-card reveal reveal-delay-1">
+        <div class="tech-card-img">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVH4yMhcfCK8yXlZr8niiMwaKyLS_UmE29xkSX-F_mp6d1FyDa1FPdcbruHzy-00pdHJFZs6RyQKxIoq_-quUICNo4MtNSXmgLY9ocT19nSmDA8tcoIs1QBarG90dLCufGcmO5wpsNflxb-UHHSvXpiIfQ4lvbk8rcYU79svakaKN1rtWjy_4Qy6DHVRPTWREOP1ZA-x8HHa4kccwGAOgWGuzUg1wFt-ZcT5Boaq23BlIx_qEWF-qmdnF0tG_sQLVaLoCKmFq1sNjS" alt="EM-i Super Hybrid" />
+        </div>
+        <div class="tech-card-body">
+          <h3 class="tech-card-title">EM-i Super Hybrid</h3>
+          <p class="tech-card-desc">Sistem hibrida canggih yang menggabungkan efisiensi tinggi, kinerja kuat, dan jangkauan berkendara yang diperpanjang untuk memberikan pengalaman mobilitas yang mulus dan cerdas.</p>
+        </div>
+      </div>
+      <div class="tech-card reveal reveal-delay-2">
+        <div class="tech-card-img">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwDV_LfwAoaxltx9raAC5PU78idcMDO7M75pAq3AkOejkB5B46wG_1lm0RPvuucitqaBUlyK5g-lh3OL_PyQXqdrNcSbUcnWnD50ihhUC_xqYNz9KqgRiZf7z9Fux3CWuLJPSE3_b1KcX3dNZ0LJ8GLZQ1eGxV6SPQaSGXPV48gHXvqJLit4QlMhUtMw19tdT6CsNnsGwy2tk2ZMStisHE1cLf2-GvSIk31gG5eagDLjFGJEUOaFEsYtYFYUsNLjEHJ6DNI8F3e1iZ" alt="Short Blade Battery" />
+        </div>
+        <div class="tech-card-body">
+          <h3 class="tech-card-title">Geely Short Blade Battery</h3>
+          <p class="tech-card-desc">Dirancang untuk keselamatan dan daya tahan maksimal, dengan teknologi sel canggih, kemampuan pengisian daya cepat, dan stabilitas termal yang luar biasa.</p>
+        </div>
+      </div>
+    </div>
+    <div class="tech-cta reveal">
+      <a href="technology.html" class="btn-primary">Selengkapnya</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     DISCOVERY
+═══════════════════════════════════════════════ -->
+<section class="discovery-section">
+  <div class="discovery-bg">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYMEUAGZP-ZTpXXK05WYw1wvUnXVMQn4x57VBsVOB2WOKbhlEItbesmo6LD2FxvQzE0y6um9RFKx2kbiSETDitg4ZJOAYj_ohwYgf920F5snUMYQR_J3M4aHQWB5CcpOf25i2nH3DH9u-6G5jagI55jEDyJucG8RqHDYwBtz3Y4qnTpKaMB9RVqk-ubJ3BI7i-_VM2I0imSKDN-idolB7lv90YPB9DRiOgfMwoOmT25aQCuOK_hR5-vCmqMjvsf4hNHVXKICYqVDZV" alt="Discover Geely"/>
+  </div>
+  <div class="discovery-content">
+    <h2 class="discovery-title">EXPERIENCE THE WORLD OF GEELY</h2>
+    <!-- <a href="#technology" class="btn-primary btn-large">Discover More</a> -->
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">GEELY</div>
+        <p class="footer-brand-desc">Driving the future with intelligent innovation and sustainable mobility solutions for Indonesia.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Models</div>
+        <div class="footer-links">
+          <a href="detail-ex2.html">Geely EX2</a>
+          <a href="detail-starray-em-i.html">Geely Starray EM-i</a>
+          <a href="detail-ex5.html">Geely EX5</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">About Geely</div>
+        <div class="footer-links">
+          <!-- <a href="#">About Us</a> -->
+          <a href="#technology">Technology</a>
+          <a href="#care">Geely Care+</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-links">
+          <a href="https://wa.me/6287833630467" target="_blank" rel="noopener noreferrer">Hubungi Kami</a>
+          <a href="https://maps.app.goo.gl/d6iispXHM5RBGLFb7?g_st=iwb" target="_blank" rel="noopener noreferrer">Find Us</a>          
+          <!-- <a href="#">Become our Dealer</a> -->
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 Geely Auto Indonesia. All rights reserved.</p>
+      <!-- <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies Settings</a>
+      </div> -->
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════ -->
+<script src="script.js" defer></script>
+</body>
+</html>

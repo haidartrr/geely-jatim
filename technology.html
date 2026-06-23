@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GEELY Technology | Kinetic Precision – Indonesia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+
+    /* ─── TECHNOLOGY PAGE SPECIFIC STYLES ─────────────────────────────── */
+    
+    .tech-hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f1416 0%, #1b2022 50%, #0f1416 100%);
+      padding-top: 120px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tech-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 20% 50%, rgba(100, 200, 255, 0.05) 0%, transparent 50%);
+      pointer-events: none;
+      animation: pulse 4s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.8; }
+    }
+
+    .tech-hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 800px;
+      animation: fadeInUp 1s ease-out;
+    }
+
+    .tech-hero-tag {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--outline);
+      margin-bottom: 20px;
+      animation: fadeInDown 0.8s ease-out;
+    }
+
+    .tech-hero-title {
+      font-family: var(--font-display);
+      font-size: 72px;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+      margin-bottom: 20px;
+      animation: fadeInUp 1s ease-out 0.1s both;
+    }
+
+    .tech-hero-desc {
+      font-size: 20px;
+      color: var(--on-surface-var);
+      line-height: 1.7;
+      margin-bottom: 40px;
+      letter-spacing: 0.3px;
+      animation: fadeInUp 1s ease-out 0.2s both;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Scroll down indicator */
+    .scroll-down {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 150px;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(100,200,255,0.12);
+      color: #64c8ff;
+      text-decoration: none;
+      z-index: 10;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+      backdrop-filter: blur(4px);
+    }
+
+    .scroll-down:hover { transform: translateX(-50%) translateY(-6px); box-shadow: 0 8px 24px rgba(0,212,255,0.06); }
+
+    .scroll-down .arrow {
+      width: 12px;
+      height: 12px;
+      border-left: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg);
+      animation: arrowDown 1.2s infinite;
+      display: inline-block;
+    }
+
+    @keyframes arrowDown {
+      0% { transform: rotate(-45deg) translateY(-2px); opacity: 0.6; }
+      50% { transform: rotate(-45deg) translateY(4px); opacity: 1; }
+      100% { transform: rotate(-45deg) translateY(-2px); opacity: 0.6; }
+    }
+
+    /* ─── FEATURE SECTIONS ─────────────────────────────── */
+    .tech-section {
+      padding: 60px 0;
+      position: relative;
+    }
+
+    .feature-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      margin-bottom: 80px;
+      animation: fadeInUp 0.8s ease-out both;
+    }
+
+    .feature-section:nth-child(1) { animation-delay: 0.1s; }
+    .feature-section:nth-child(2) { animation-delay: 0.2s; }
+    .feature-section:nth-child(3) { animation-delay: 0.3s; }
+
+    .feature-section.reverse {
+      grid-template-columns: 1fr 1fr;
+      direction: rtl;
+    }
+
+    .feature-section.reverse > * {
+      direction: ltr;
+    }
+
+    .feature-text {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .feature-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #64c8ff;
+    }
+
+    .feature-title {
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .feature-desc {
+      font-size: 16px;
+      color: var(--on-surface-var);
+      line-height: 1.8;
+      letter-spacing: 0.2px;
+    }
+
+    .feature-image {
+      width: 100%;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, rgba(100, 200, 255, 0.1) 0%, rgba(50, 150, 255, 0.05) 100%);
+      border-radius: var(--r-xl);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border: var(--ghost);
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .feature-section:hover .feature-image {
+      transform: scale(1.03);
+      box-shadow: 0 20px 60px rgba(100, 200, 255, 0.15);
+    }
+
+    .feature-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .feature-image svg {
+      width: 90%;
+      height: 90%;
+    }
+
+    /* ─── GEA ARCHITECTURE SECTION ─────────────────────────────── */
+    .gea-intro {
+      text-align: center;
+      margin-bottom: 60px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .section-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #64c8ff;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 52px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 18px;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    .section-desc {
+      font-size: 18px;
+      color: var(--on-surface-var);
+      line-height: 1.8;
+      letter-spacing: 0.2px;
+    }
+
+    /* ─── PLATFORM GRID ─────────────────────────────── */
+    .platform-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 60px;
+    }
+
+    .platform-card {
+      background: var(--surface-container);
+      border: var(--ghost);
+      border-radius: var(--r-xl);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .platform-card:hover {
+      background: var(--surface-high);
+      border-color: rgba(100, 200, 255, 0.3);
+      transform: translateY(-8px);
+      box-shadow: 0 20px 50px rgba(100, 200, 255, 0.1);
+    }
+
+    .platform-image {
+      width: 100%;
+      aspect-ratio: 16/12;
+      background: linear-gradient(135deg, rgba(100, 200, 255, 0.1) 0%, rgba(50, 150, 255, 0.05) 100%);
+      border-radius: var(--r-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .platform-image svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .platform-title {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .platform-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .platform-list li {
+      display: flex;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--on-surface-var);
+      line-height: 1.6;
+    }
+
+    .platform-list li::before {
+      content: '✓';
+      color: #64c8ff;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* ─── EM-I SECTION ─────────────────────────────── */
+    .emi-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      margin-bottom: 100px;
+      margin-bottom: 80px;
+      animation: fadeInUp 0.8s ease-out both;
+    }
+
+    .emi-image-wrapper {
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+          }
+
+          .emi-section:hover .emi-image-wrapper {
+            transform: scale(1.02);
+            box-shadow: 0 20px 60px rgba(100, 200, 255, 0.15);
+      background: linear-gradient(135deg, rgba(100, 200, 255, 0.1) 0%, rgba(50, 150, 255, 0.05) 100%);
+      border-radius: var(--r-xl);
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 4/3;
+      border: var(--ghost);
+    }
+
+    .emi-image-wrapper svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .emi-content {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .emi-subtitle {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #64c8ff;
+    }
+
+    .emi-title {
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.3;
+    }
+
+    .emi-desc {
+      font-size: 16px;
+      color: var(--on-surface-var);
+      line-height: 1.7;
+    }
+
+    .emi-specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .spec-item {
+      background: var(--surface-high);
+      border: var(--ghost);
+      border-radius: var(--r-lg);
+      padding: 18px;
+      transition: all 0.3s ease;
+    }
+
+    .spec-item:hover {
+      border-color: rgba(100, 200, 255, 0.3);
+      transform: translateY(-3px);
+    }
+
+    .spec-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--outline);
+      margin-bottom: 6px;
+    }
+
+    .spec-value {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* ─── HOW DOES EM-I WORK ─────────────────────────────── */
+    .emi-work-section {
+      background: rgba(26, 31, 33, 0.5);
+      border-radius: var(--r-xl);
+      padding: 70px 40px;
+      margin-bottom: 80px;
+      animation: fadeInUp 0.8s ease-out both;
+    }
+
+    .work-title {
+      font-family: var(--font-display);
+      font-size: 35px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 40px;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      text-align: center;
+    }
+
+    .work-features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .work-feature-item {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      cursor: pointer;
+      padding: 18px;
+      border-radius: var(--r-lg);
+      transition: all 0.3s ease;
+    }
+
+    .work-feature-item:hover {
+      background: rgba(100, 200, 255, 0.08);
+      transform: translateY(-4px);
+    }
+
+    .work-feature-item.active {
+      background: rgba(100, 200, 255, 0.15);
+      border: 1px solid rgba(100, 200, 255, 0.3);
+      border-radius: var(--r-lg);
+    }
+
+    .work-feature-icon {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto;
+      background: rgba(100, 200, 255, 0.15);
+      border: 1px solid rgba(100, 200, 255, 0.3);
+      border-radius: var(--r-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      transition: all 0.3s ease;
+    }
+
+    .work-feature-item.active .work-feature-icon {
+      background: rgba(100, 200, 255, 0.3);
+      border-color: rgba(100, 200, 255, 0.6);
+      box-shadow: 0 0 20px rgba(100, 200, 255, 0.3);
+    }
+
+    .work-feature-label {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #64c8ff;
+    }
+
+    .work-feature-desc {
+      font-size: 14px;
+      color: var(--on-surface-var);
+      line-height: 1.6;
+      letter-spacing: 0.2px;
+    }
+
+    /* ─── TECH HIGHLIGHTS ─────────────────────────────── */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+        margin-top: 50px;
+        animation: fadeInUp 0.8s ease-out 0.2s both;
+      margin-top: 60px;
+    }
+
+    .highlight-card {
+      background: linear-gradient(135deg, var(--surface-container) 0%, var(--surface-high) 100%);
+      border: var(--ghost);
+      border-radius: var(--r-xl);
+      padding: 50px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      transition: all 0.3s ease;
+      min-height: 350px;
+    }
+
+    .highlight-card:hover {
+      border-color: rgba(100, 200, 255, 0.3);
+      transform: translateY(-5px);
+    }
+
+    .highlight-image {
+      width: 100%;
+      aspect-ratio: 16/10;
+      background: linear-gradient(135deg, rgba(100, 200, 255, 0.1) 0%, rgba(50, 150, 255, 0.05) 100%);
+      border-radius: var(--r-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .highlight-image svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .highlight-number {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #64c8ff;
+    }
+
+    .highlight-title {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.3;
+    }
+
+    .highlight-desc {
+      font-size: 15px;
+      color: var(--on-surface-var);
+      line-height: 1.7;
+      flex-grow: 1;
+    }
+
+    /* ─── RESPONSIVE ─────────────────────────────── */
+    @media (max-width: 1024px) {
+      .feature-section,
+      .emi-section,
+      .platform-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .feature-section.reverse {
+        direction: ltr;
+      }
+
+      .section-title {
+        font-size: 42px;
+      }
+
+      .feature-title,
+      .emi-title,
+      .highlight-title {
+        font-size: 32px;
+      }
+
+      .work-features {
+        grid-template-columns: 1fr;
+      }
+
+      .work-title {
+        font-size: 36px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .tech-section {
+        padding: 50px 0;
+      }
+
+      .feature-section,
+      .emi-section {
+        transition: all 0.4s ease;
+      }
+
+      .work-image-display:hover {
+        box-shadow: 0 20px 60px rgba(100, 200, 255, 0.12);
+        margin-bottom: 45px;
+      }
+
+      .section-title {
+        font-size: 32px;
+      }
+
+      .feature-title,
+      .emi-title {
+        font-size: 24px;
+      }
+
+      .platform-card,
+      .highlight-card {
+        padding: 30px;
+      }
+
+      .emi-specs {
+        grid-template-columns: 1fr;
+      }
+
+      .highlights-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════ 
+     MOBILE MENU
+═══════════════════════════════════════════════ -->
+<div class="mobile-menu" id="mobile-menu">
+  <span class="mobile-menu-close material-symbols-outlined" id="mobile-close">close</span>
+  <a href="index.html#models">Models</a>
+  <div class="mobile-submenu">
+    <a href="detail-ex2.html" >GEELY EX2</a>
+    <a href="detail-starray.html" >GEELY STARRAY EM-i</a>
+    <a href="detail-ex5.html" >GEELY EX5</a>
+  </div>
+  <a href="technology.html">Technology</a>
+  <a href="index.html#care">Geely Care</a>
+  <a href="https://maps.app.goo.gl/d6iispXHM5RBGLFb7?g_st=iwb" target="_blank" rel="noopener noreferrer">Find Us</a>
+  <!-- <a href="#">About Us</a> -->
+  <!-- <a class="btn-primary btn-wide" href="https://wa.me/6287833630467" target="_blank" rel="noopener noreferrer">Test Drive</a> -->
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════ -->
+<nav id="main-nav" style="background: rgba(15,15,15,0.92); padding-top: 3px; padding-bottom: 3px;">
+  <div class="nav-left">
+    <div class="brand">
+        <img src="images/logo-geely-removebg-preview.png" alt="Geely Logo" class="geely-logo-img">
+        <!-- <span class="care-logo-text">GEELY</span> -->
+    </div>
+    <ul class="nav-links">
+      <li class="nav-item dropdown">
+        <a href="index.html#models" class="nav-link"><strong>Models</strong></a>
+        <ul class="dropdown-menu">
+          <li><a href="detail-ex2.html" >GEELY EX2</a></li>
+          <li><a href="detail-starray.html" >GEELY STARRAY EM-i</a></li>
+          <li><a href="detail-ex5.html" >GEELY EX5</a></li>
+        </ul>
+      </li>
+      <li><a href="technology.html" class="active"><strong>Technology</strong></a></li>
+      <li><a href="index.html#care"><strong>Geely Care+</strong></a></li>
+      <li><a href="https://maps.app.goo.gl/d6iispXHM5RBGLFb7?g_st=iwb" target="_blank" rel="noopener noreferrer"><strong>Find Us</strong></a></li>
+      <!-- <li><a href="#"><strong>About Us</strong></a></li> -->
+    </ul>
+  </div>
+  <div class="nav-right">
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════════════ -->
+<section class="tech-hero">
+  <img src="images/tech-hero-bg1.jpg" alt="GEELY Technology" class="tech-hero-bg" style="width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; opacity: 0.15;">
+
+  <div class="tech-hero-content">
+    <p class="tech-hero-tag">INOVASI TEKNOLOGI TERDEPAN</p>
+    <h1 class="tech-hero-title">Teknologi Geely</h1>
+    <p class="tech-hero-desc">Arsitektur Elektrik Cerdas Global yang Menghadirkan Masa Depan Berkendara</p>
+  </div>
+  <a href="#gea-platform" class="scroll-down" id="scrollDownBtn" aria-label="Scroll down">
+    <span class="arrow"></span>
+  </a>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+  GEA PLATFORM SECTION
+═══════════════════════════════════════════════ -->
+<section id="gea-platform" class="tech-section container">
+  <div class="section-header">
+    <p class="section-tag">Arsitektur Dasar</p>
+    <h2 class="section-title">GEA Platform</h2>
+    <p class="section-desc">Global Intelligent Electric Architecture - Fondasi teknologi cerdas yang menghadirkan inovasi dan keselamatan tingkat dunia</p>
+  </div>
+
+  <div class="platform-grid">
+    <!-- PHEV Platform -->
+    <div class="platform-card">
+      <div class="platform-image">
+        <img src="images/phev-geely-removebg-preview.png" alt="PHEV GEA Platform" style="width: 100%; height: 100%; object-fit: contain;">
+      </div>
+      <h3 class="platform-title">PHEV Technologies</h3>
+      <ul class="platform-list">
+        <li>Baterai energi tinggi dengan teknologi terkini</li>
+        <li>Sistem regenerasi energi pengereman</li>
+        <li>Efisiensi bahan bakar hingga 40% lebih baik</li>
+        <li>Performa mesin yang optimal</li>
+        <li>Jangkauan berkendara yang lebih jauh</li>
+      </ul>
+    </div>  
+
+    <!-- Pure Electric Platform -->
+    <div class="platform-card">
+      <div class="platform-image">
+        <img src="images/bev-geely-removebg-preview.png" alt="Pure Electric BEV Platform" style="width: 100%; height: 100%; object-fit: contain;">
+      </div>
+      <h3 class="platform-title">Pure Electric Technologies di GEA Platform</h3>
+      <ul class="platform-list">
+        <li>Sistem baterai 100% listrik terdepan</li>
+        <li>Efisiensi energi yang luar biasa</li>
+        <li>Teknologi pengisian daya super cepat</li>
+        <li>Jangkauan hingga 500+ kilometer</li>
+        <li>Ramah lingkungan dengan emisi nol</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     GEA FEATURES SECTION
+═══════════════════════════════════════════════ -->
+<section class="tech-section container">
+
+  <!-- HIGH STRENGTH FRAME -->
+  <div class="feature-section">
+    <div class="feature-text">
+      <p class="feature-tag">Fitur Unggulan</p>
+      <h2 class="feature-title">High Strength Frame</h2>
+      <p class="feature-desc">Rangka struktur tinggi yang mengoptimalkan keselamatan penumpang dengan distribusi beban yang sempurna di semua kondisi berkendaan. Material berkualitas tinggi memberikan perlindungan maksimal.</p>
+    </div>
+    <div class="feature-image">
+      <img src="images/highframe-geely-removebg-preview.png" alt="High Strength Frame" style="width: 100%; height: 100%; object-fit: contain;">
+    </div>
+  </div>
+
+  <!-- MULTI-DIRECTIONAL STRUCTURE -->
+  <div class="feature-section reverse">
+    <div class="feature-text">
+      <p class="feature-tag">Struktur Optimal</p>
+      <h2 class="feature-title">Multi-Directional Structure</h2>
+      <p class="feature-desc">Struktur multidimensional yang memberikan stabilitas superior dalam berbagai kondisi jalan. Desain canggih menyerap energi dampak dengan efisien untuk keselamatan maksimal penumpang.</p>
+    </div>
+    <div class="feature-image">
+      <img src="images/multi-geely.jpeg" alt="Multi-Directional Structure" style="width: 100%; height: 100%; object-fit: contain;">
+    </div>
+  </div>
+
+  <!-- CELL TO BODY TECHNOLOGY -->
+  <div class="feature-section">
+    <div class="feature-text">
+      <p class="feature-tag">Integrasi Baterai</p>
+      <h2 class="feature-title">Cell to Body Technology</h2>
+      <p class="feature-desc">Integrasi baterai langsung ke bodi kendaraan untuk efisiensi ruang optimal dan performa maksimal. Teknologi ini meningkatkan jangkauan dan mengurangi berat keseluruhan kendaraan secara signifikan.</p>
+    </div>
+    <div class="feature-image">
+      <img src="images/ceelbody-geely-removebg-preview.png" alt="Cell to Body Technology" style="width: 100%; height: 100%; object-fit: contain;">
+    </div>
+  </div>
+
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     EM-I SUPER HYBRID SECTION
+═══════════════════════════════════════════════ -->
+<section class="tech-section container">
+  <div class="emi-section">
+    <div class="emi-image-wrapper">
+      <img src="images/hybrid-geely-removebg-preview.png" alt="EM-i Super Hybrid" style="width: 100%; height: 100%; object-fit: contain;">
+    </div>
+
+    <div class="emi-content">
+      <p class="emi-subtitle">Sistem Hybrid Terdepan</p>
+      <h2 class="emi-title">EM-i Super Hybrid</h2>
+      <p class="emi-desc">Menggabungkan kekuatan mesin bensin dan motor elektrik untuk memberikan performa maksimal dengan konsumsi bahan bakar minimal. Sistem canggih ini secara otomatis menentukan kapan menggunakan tenaga mesin, motor, atau kombinasi keduanya untuk hasil optimal.</p>
+
+      <div class="emi-specs">
+        <div class="spec-item">
+          <p class="spec-label">Mesin Bensin</p>
+          <p class="spec-value">1.5L Turbo</p>
+        </div>
+        <div class="spec-item">
+          <p class="spec-label">Motor Listrik</p>
+          <p class="spec-value">120 kW</p>
+        </div>
+        <div class="spec-item">
+          <p class="spec-label">Daya Gabungan</p>
+          <p class="spec-value">190 PS</p>
+        </div>
+        <div class="spec-item">
+          <p class="spec-label">Torsi Maksimal</p>
+          <p class="spec-value">290 Nm</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     HOW DOES EM-I WORK
+═══════════════════════════════════════════════ -->
+<section class="tech-section container">
+  <div class="emi-work-section">
+    <h2 class="work-title">Bagaimana EM-i Bekerja?</h2>
+
+    <div class="work-image-display" id="modeImageDisplay">
+      <img src="images/pure-mode_3_11zon.jpeg" alt="Pure Electric Mode" id="modeImage" style="width: 100%; height: 100%; object-fit: contain;">
+    </div>
+
+    <!-- <div class="work-diagram">
+      <svg width="100%" height="100%" viewBox="0 0 500 250" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="max-width: 500px;">
+        <circle cx="100" cy="125" r="35" fill="rgba(100,200,255,0.1)" stroke="#64c8ff" stroke-width="2"/>
+        <text x="100" y="130" text-anchor="middle" fill="#64c8ff" font-size="14" font-weight="bold">Engine</text>
+        
+        <circle cx="400" cy="125" r="35" fill="rgba(100,200,255,0.1)" stroke="#64c8ff" stroke-width="2"/>
+        <text x="400" y="130" text-anchor="middle" fill="#64c8ff" font-size="14" font-weight="bold">Motor</text>
+
+        <circle cx="250" cy="125" r="40" fill="rgba(0,212,255,0.15)" stroke="#00d4ff" stroke-width="2"/>
+        <text x="250" y="132" text-anchor="middle" fill="#00d4ff" font-size="16" font-weight="bold">EM-i</text>
+
+        <path d="M 135 125 L 210 125" stroke="#64c8ff" stroke-width="2" marker-end="url(#arrowhead)"/>
+        <path d="M 290 125 L 365 125" stroke="#64c8ff" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+        <defs>
+          <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+            <polygon points="0 0, 10 3, 0 6" fill="#64c8ff"/>
+          </marker>
+        </defs>
+      </svg>
+    </div> -->
+
+    <div class="work-features">
+      <div class="work-feature-item active" data-mode="electric" data-image="images/pure-mode_3_11zon.jpeg">
+        <p class="work-feature-label">Pure Electric Mode</p>
+        <p class="work-feature-desc">Dalam mode ini, kendaraan beroperasi sebagai kendaraan listrik murni, yang sepenuhnya ditenagai oleh baterai. Nikmati berkendara tanpa emisi dengan torsi instan dan keheningan yang menenangkan. Baterai diisi ulang melalui pengereman regeneratif dalam mode ini.</p>
+      </div>
+      <div class="work-feature-item" data-mode="hybrid" data-image="images/hybrid-mode_2_11zon.jpeg">
+        <p class="work-feature-label">Hybrid Mode</p>
+        <p class="work-feature-desc">Keseimbangan sempurna antara tenaga dan daya tahan. Motor listrik dan mesin bensin bekerja bersama dalam harmoni yang sempurna dan cerdas untuk memberikan efisiensi optimal dan jarak tempuh maksimum. Dalam mode ini, baterai dapat diisi daya melalui pengereman regeneratif.</p>
+      </div>
+      <div class="work-feature-item" data-mode="power" data-image="images/power-mode_1_11zon.jpeg">
+        <p class="work-feature-label">Power Mode</p>
+        <p class="work-feature-desc">Maksimalkan potensi kendaraan. Saat akselerasi dan responsivitas maksimal dibutuhkan, mode ini mengaktifkan motor listrik dan motor bensin secara bersamaan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     TECH HIGHLIGHTS SECTION
+═══════════════════════════════════════════════ -->
+<!-- <section class="tech-section container">
+  <div class="gea-intro" style="margin-bottom: 60px;">
+    <p class="section-tag">Pencapaian Teknologi</p>
+    <h2 class="section-title">GEA BEV Tech Highlights</h2>
+    <p class="section-desc">Inovasi yang membedakan Geely di industri otomotif modern</p>
+  </div>
+
+  <div class="highlights-grid">
+    <div class="highlight-card">
+      <div class="highlight-image">
+        <svg width="100%" height="100%" viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+          <rect x="50" y="50" width="300" height="150" rx="8" fill="url(#highlight1grad)" stroke="rgba(100,200,255,0.3)" stroke-width="1"/>
+          <circle cx="100" cy="100" r="15" fill="rgba(100,200,255,0.2)" stroke="#64c8ff" stroke-width="2"/>
+          <circle cx="200" cy="80" r="20" fill="rgba(100,200,255,0.15)" stroke="#64c8ff" stroke-width="2"/>
+          <circle cx="300" cy="110" r="18" fill="rgba(100,200,255,0.2)" stroke="#64c8ff" stroke-width="2"/>
+          <defs>
+            <linearGradient id="highlight1grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#1b2022;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#0f1416;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="highlight-content">
+        <p class="highlight-number">01. World's First 1-in-1 E-Drive</p>
+        <h3 class="highlight-title">Sistem E-Drive Terdepan</h3>
+        <p class="highlight-desc">Teknologi first-in-class dengan integrasi sempurna antara motor listrik, transmisi, dan sistem kontrol dalam satu unit kompak yang revolusioner.</p>
+      </div>
+    </div>
+
+    <div class="highlight-card">
+      <div class="highlight-image">
+        <svg width="100%" height="100%" viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+          <rect x="50" y="50" width="300" height="150" rx="8" fill="url(#highlight2grad)" stroke="rgba(0,212,255,0.3)" stroke-width="1"/>
+          <path d="M 80 180 L 120 100 L 160 140 L 200 80 L 240 120 L 280 90 L 320 130" stroke="#00d4ff" stroke-width="2" fill="none" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="highlight2grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#1b2022;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#0f1416;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="highlight-content">
+        <p class="highlight-number">02. Geely Shengpu Blade Battery</p>
+        <h3 class="highlight-title">Baterai Revolusioner</h3>
+        <p class="highlight-desc">Baterai blade design dengan keamanan tertinggi, kapasitas besar, dan daya tahan luar biasa untuk jangkauan berkendara maksimal.</p>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer style="background: var(--surface-lowest); padding: 60px 0; border-top: var(--divider);">
+  <div class="container">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px;">
+      <div>
+        <h4 style="font-family: var(--font-display); font-size: 16px; font-weight: 700; margin-bottom: 20px;">GEELY</h4>
+        <p style="font-size: 14px; color: var(--on-surface-var); line-height: 1.6;">Driving the future with intelligent innovation and sustainable mobility solutions for Indonesia.</p>
+      </div>
+      <div>
+        <p class="lbl-md" style="margin-bottom: 15px;">Products</p>
+        <ul style="display: flex; flex-direction: column; gap: 10px;">
+          <li><a href="detail-ex2.html" style="font-size: 14px; color: var(--on-surface-var);">GEELY EX2</a></li>
+          <li><a href="detail-ex5.html" style="font-size: 14px; color: var(--on-surface-var);">GEELY EX5</a></li>
+          <li><a href="detail-starray.html" style="font-size: 14px; color: var(--on-surface-var);">GEELY STARRAY EM-i</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="lbl-md" style="margin-bottom: 15px;">Contact</p>
+        <ul style="display: flex; flex-direction: column; gap: 10px;">
+          <!-- <li><a href="#" style="font-size: 14px; color: var(--on-surface-var);">Tentang Kami</a></li> -->
+          <li><a href="https://wa.me/6287833630467" target="_blank" rel="noopener noreferrer" style="font-size: 14px; color: var(--on-surface-var);">Hubungi Kami</a></li>
+          <li><a href="https://maps.app.goo.gl/d6iispXHM5RBGLFb7?g_st=iwb" target="_blank" rel="noopener noreferrer" style="font-size: 14px; color: var(--on-surface-var);">Find Us</a></li>
+          <!-- <li><a href="#" style="font-size: 14px; color: var(--on-surface-var);">Kebijakan Privasi</a></li> -->
+        </ul>
+      </div>
+    </div>
+    <div style="border-top: var(--divider); padding-top: 30px; text-align: center;">
+      <p style="font-size: 13px; color: var(--outline);">© 2024 Geely Jawa Timur. Semua hak dilindungi.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script>
+  // Mobile Menu Toggle
+  const hamburgerMobile = document.getElementById('hamburger-mobile');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const mobileClose = document.getElementById('mobile-close');
+
+  hamburgerMobile?.addEventListener('click', () => {
+    mobileMenu.classList.add('active');
+  });
+
+  mobileClose?.addEventListener('click', () => {
+    mobileMenu.classList.remove('active');
+  });
+
+  mobileMenu?.addEventListener('click', (e) => {
+    if (e.target === mobileMenu) {
+      mobileMenu.classList.remove('active');
+    }
+  });
+
+  // Close mobile menu when a link is clicked
+  document.querySelectorAll('.mobile-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('active');
+    });
+  });
+
+  // Work Feature Mode Switching
+  const workFeatureItems = document.querySelectorAll('.work-feature-item');
+  const modeImage = document.getElementById('modeImage');
+  const modeImageDisplay = document.getElementById('modeImageDisplay');
+
+  workFeatureItems.forEach(item => {
+    item.addEventListener('click', () => {
+      // Remove active class from all items
+      workFeatureItems.forEach(i => i.classList.remove('active'));
+      
+      // Add active class to clicked item
+      item.classList.add('active');
+      
+      // Get image source from data attribute
+      const imageSrc = item.getAttribute('data-image');
+      
+      // Add fade animation
+      modeImageDisplay.classList.remove('fade-in');
+      setTimeout(() => {
+        modeImage.src = imageSrc;
+        modeImageDisplay.classList.add('fade-in');
+      }, 10);
+    });
+  });
+
+  // Smooth scroll for hero scroll-down button
+  const scrollBtn = document.getElementById('scrollDownBtn');
+  const geaTarget = document.getElementById('gea-platform');
+  scrollBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    geaTarget?.scrollIntoView({ behavior: 'smooth' });
+  });
+</script>
+</body>
+</html>
